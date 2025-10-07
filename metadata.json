@@ -1,0 +1,5 @@
+{
+  "name": "Veo Video Generator",
+  "description": "A comprehensive video generator using Google's Veo model through the Gemini API. Create high-fidelity videos from text prompts and images, with options to control aspect ratio and other parameters.",
+  "requestFramePermissions": []
+}
